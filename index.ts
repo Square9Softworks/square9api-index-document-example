@@ -6,7 +6,7 @@ import {
   type UploadResponse,
 } from "./models";
 
-const baseUrl = process.env.SQUARE9_BASEURL ?? "http://localhost/square9api";
+const baseUrl = process.env.SQUARE9_BASEURL ?? "http://localhost/square9api/api";
 const username = process.env.SQUARE9_USERNAME ?? "myuser";
 const password = process.env.SQUARE9_PASSWORD ?? "mypassword";
 
