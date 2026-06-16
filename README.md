@@ -4,10 +4,11 @@ The repository contains an example of how one would use the Square9API to
 
 1. Upload a document to the cache
 2. Import that document into an archive
-3. Update its field data
-4. Update its table data
-5. Update its annotation data
-6. Replace the document contents with a new file.
+3. Creates a document update session
+4. Update its field data
+5. Update its table data
+6. Update its annotation data
+7. Replace the document contents with a new file.
 
 ## Running the example
 
